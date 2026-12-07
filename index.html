@@ -4,372 +4,203 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vivian Cunha Psicanalista</title>
-<meta name="claude:search" content="Site de uma psicanalista com atendimento online e presencial: apresentação, como funciona a análise, quando procurar, perguntas frequentes e contato por WhatsApp. Visual calmo em vinho e rosa com a ilustração de um consultório com divã. Uma página única, também chamada de site institucional ou landing page de terapia.">
-<meta name="description" content="Vivian Cunha, psicanalista. Atendimento online e presencial para adultos. Um espaço de escuta para falar do que dói e entender o que se repete. Agende sua primeira conversa pelo WhatsApp.">
-<meta property="og:title" content="Vivian Cunha | Psicanalista">
-<meta property="og:description" content="Atendimento psicanalítico online e presencial. Agende sua primeira conversa.">
+<meta name="claude:search" content="Site de uma psicanalista e terapeuta com atendimento online e sessões individuais: foto de destaque, cartões de serviço, sobre o trabalho, missão, chamada para conversar no WhatsApp, benefícios da terapia e redes sociais. Visual elegante em tons de bege, caramelo e marrom com tipografia serifada fina. Página única, também chamada de site institucional ou landing page de terapia.">
+<meta name="description" content="Vivian Cunha, psicanalista e terapeuta. Atendimento online e sessões individuais em um espaço de escuta acolhedora, ética e sem julgamentos. Fale comigo pelo WhatsApp.">
+<meta property="og:title" content="Vivian Cunha | Psicanálise e Terapia">
+<meta property="og:description" content="Atendimento online e sessões individuais. Um espaço de escuta acolhedora, ética e sem julgamentos.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#4a1f33">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a1f33'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23f2d3cb'%3EVC%3C/text%3E%3C/svg%3E">
+<meta property="og:image" content="assets/missao.jpg">
+<meta name="theme-color" content="#4d3622">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234d3622'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23ccbba1'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wdth,wght@0,62.5,300;1,62.5,200;1,100,100;1,100,300&family=Raleway:ital,wght@0,200;0,300;0,400;0,700;1,300&family=Montserrat:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE  tender and calm: few hues, air, fine detail
-   IDEA   the consulting room itself: a quiet room with a divan, an armchair and late-afternoon light
-   PICTURE large illustrated room scene, divan in the centre, window light falling across the floor
-   COLOUR wine #4a1f33 dominant, powder rose #efd0c8 support, saffron #e5a23c accent; white reading bands
-   TYPE   Fraunces (display) + Figtree (text)
-   LAYOUT laptop: wine band, title top-left, scene full width under it; phone: title, scene, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1d0f16);--ink:light-dark(#2a1520,#f5e6e1);--soft:light-dark(#6b4a58,#cdb2b9);--wine:#4a1f33;--wine2:#5d2a42;--rose:light-dark(#efd0c8,#3a1d2a);--rose2:#efd0c8;--sun:#e5a23c;--line:light-dark(#ead9d4,#3d2430);--card:light-dark(#fbf3f1,#28141e)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+/* VOICE  elegante e acolhedor, recriação fiel do site original
+   IDEA   editorial de revista: foto grande, serifas finas condensadas, ouro envelhecido
+   PICTURE retrato recortado sobre a estante iluminada, com traços brancos curvos
+   COLOUR papel #fbfaf8, caramelo #ccbba1, café #4d3622, branco
+   TYPE   Noto Serif Display (fina, condensada) + Raleway + Montserrat
+   LAYOUT tudo escala proporcionalmente à largura, como no original; colunas de 955px no centro */
+:root{color-scheme:light;--c1:#ccbba1;--c2:#4d3622;--grad:linear-gradient(90deg,#ccbba1,#4d3622);--serif:"Noto Serif Display",Didot,Georgia,serif;--sans:Raleway,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-img,svg{max-width:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--c2);font:16px/1.5 var(--sans);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,44px)}
-h3{font-size:21px;letter-spacing:-.01em}
-p{margin:0 0 1em}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
-.nav{position:sticky;top:0;z-index:10;background:var(--wine);color:var(--rose2);padding:0 max(5vw,16px)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.brand{font-family:Fraunces,Georgia,serif;font-size:20px;text-decoration:none;color:#fff;white-space:nowrap}
-.brand small{font-family:Figtree,sans-serif;font-size:14px;color:var(--rose2);margin-left:8px}
-.links{display:flex;gap:4px;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;color:var(--rose2)}
-.links a:hover,.links a:focus-visible{background:var(--wine2);color:#fff;outline:none}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px Figtree,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.btn.main{background:var(--sun);color:#2a1520}
-.btn.main:hover{background:#efb557}
-.btn.ghost{border-color:currentColor;color:inherit}
-.btn svg{width:20px;height:20px;flex:none}
-.hero{background:var(--wine);color:#fff;padding-bottom:0}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end}
-.hero h1{font-size:clamp(40px,6vw,72px);font-weight:400}
-.hero h1 b{font-weight:600;display:block}
-.hero .lead{color:var(--rose2);font-size:19px;max-width:34em}
-.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-.scene{display:block;width:100%;height:clamp(260px,38vw,470px);margin-top:clamp(28px,4vw,48px)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
-.facts div{padding:22px max(2vw,16px);border-left:1px solid var(--line)}
-.facts div:first-child{border-left:0}
-.facts b{display:block;font-family:Fraunces,Georgia,serif;font-size:20px}
-.facts span{color:var(--soft);font-size:15px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,6vw,96px);align-items:start}
-.quote{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,2.6vw,32px);line-height:1.3;color:var(--ink);border-left:3px solid var(--sun);padding-left:24px;margin:28px 0 0}
-.quote cite{display:block;font:15px Figtree,sans-serif;color:var(--soft);margin-top:12px;font-style:normal}
-.body p{color:var(--ink)}
-.body .muted{color:var(--soft)}
-.rose{background:var(--rose)}
-.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.steps li{background:var(--bg);border-radius:18px;padding:28px 24px;display:flex;flex-direction:column;gap:12px}
-.steps svg{width:56px;height:56px}
-.steps p{margin:0;color:var(--soft);font-size:16px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.head p{max-width:30em;color:var(--soft);margin:0}
-.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
-.topics div{padding:26px 24px 26px 0;border-bottom:1px solid var(--line)}
-.topics h3{margin-bottom:8px}
-.topics p{margin:0;color:var(--soft);font-size:16px}
-.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px)}
-details{border-bottom:1px solid var(--line)}
-details:first-child{border-top:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;position:relative;font-weight:600;font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:8px;top:50%;width:12px;height:12px;border-right:2px solid var(--sun);border-bottom:2px solid var(--sun);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
-summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-details p{color:var(--soft);padding-right:40px}
-.cta{background:var(--wine);color:#fff}
-.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
-.cta p{color:var(--rose2)}
-.contact{background:var(--wine2);border-radius:20px;padding:28px;display:grid;gap:18px}
-.contact a.row{display:flex;gap:14px;align-items:center;text-decoration:none;color:#fff;min-height:44px}
-.contact a.row:hover span{text-decoration:underline}
-.contact .ico{width:44px;height:44px;border-radius:50%;background:var(--wine);display:grid;place-items:center;flex:none}
-.contact .ico svg{width:22px;height:22px}
-.contact small{display:block;color:var(--rose2);font-size:14px}
-.note{font-size:14px;color:var(--rose2);opacity:.85;margin:0}
-footer{background:#2e1220;color:var(--rose2);padding:28px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.float{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.float svg{width:30px;height:30px}
-.float:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:820px){.hero .top,.two,.faq,.cta .wrap{grid-template-columns:minmax(0,1fr)}.links{display:none}}
-@media(max-width:600px){.steps,.topics{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.facts div{border-left:0;border-top:1px solid var(--line)}.facts div:first-child{border-top:0}.btn{width:100%;justify-content:center}.brand small{display:none}.scene{height:260px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}#steam{display:none}}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.serif{font-family:var(--serif);font-variation-settings:"wdth" 62.5;font-weight:300;letter-spacing:-.02em;line-height:.92}
+.it{font-style:italic}
+
+/* HERO */
+.hero{position:relative;aspect-ratio:1366/1725;overflow:hidden;background:#b98a52 url(assets/hero-fundo.jpg) center/cover;container-type:inline-size}
+.hero .tag{position:absolute;top:3.1%;left:0;right:0;text-align:center;color:#fff;font:700 1.85cqw/1 var(--sans);letter-spacing:.32em;margin:0;z-index:1}
+.hero h1{position:absolute;inset:0;margin:0;font-weight:400;z-index:1}
+.hero .nome{position:absolute;left:24.4%;top:4.6%;font:100 italic 22.4cqw/1 var(--serif);font-variation-settings:"wdth" 100;letter-spacing:-.035em;color:#fff}
+.hero .sob{position:absolute;right:20%;top:22.4%;font:300 italic 5.1cqw/1 var(--sans);color:#fff;letter-spacing:-.01em}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero .foto{position:absolute;left:2.2%;top:10.3%;width:94.6%;z-index:3}
+
+/* CARTÕES */
+.papel{background:#fbfaf8 url(assets/papel.jpg) center/cover;padding:6.4vw 16px 8vw}
+.col{max-width:955px;margin:0 auto}
+.card{position:relative;display:block;aspect-ratio:955/326;border-radius:1.5cqw;container-type:inline-size;text-decoration:none;margin-bottom:8.6%}
+.col>.card{margin-bottom:clamp(28px,6vw,82px)}
+.card.borda::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.2px;background:linear-gradient(120deg,#d9cab3,#4d3622);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.card .t{position:absolute;top:50%;transform:translate(-50%,-50%);text-align:center;font-size:8.5cqw;white-space:nowrap}
+.c1 .t{left:27%}
+.c1 .img{position:absolute;left:49.4%;top:18%;width:48.8%;height:74%;object-fit:cover;clip-path:polygon(0 18%,8% 0,86% 0,100% 22%,100% 88%,93% 100%,13% 100%,0 80%);border-radius:3cqw}
+.c2{background:#8a6036 url(assets/sessoes-individuais.jpg) center/cover;overflow:hidden}
+.c2 .t{left:74.5%;color:#fff;font-size:9.4cqw}
+.c3 .t{left:25%;font-size:10cqw}
+.c3 .t span{display:inline-block;border-bottom:.75cqw solid var(--c1);padding-bottom:.1em;line-height:.85}
+.c3 .cel{position:absolute;left:43%;top:-10%;width:59%;z-index:1;filter:drop-shadow(0 1.5cqw 2cqw rgba(0,0,0,.12))}
+.c3:hover .t span,.c3:focus-visible .t span{border-color:var(--c2)}
+.card:focus-visible{outline:3px solid var(--c2);outline-offset:6px}
+
+/* SOBRE */
+.sobre{padding:clamp(24px,7vw,96px) 0 0}
+.sobre h2{font-size:clamp(40px,5.95vw,82px);margin:0 0 .75em;padding-left:.15em}
+.sobre p{font:300 clamp(17px,2.3vw,31px)/1.75 var(--sans);margin:0 0 1.6em}
+
+/* MISSÃO */
+.missao{position:relative;aspect-ratio:1366/2012;background:#2b2523 url(assets/missao.jpg) 40% 0/cover;container-type:inline-size;color:#fff}
+.missao .txt{position:absolute;left:64.6%;top:5.6%;width:32%}
+.missao h2{font:200 italic 7.4cqw/.92 var(--serif);font-variation-settings:"wdth" 62.5;letter-spacing:-.02em;margin:0 0 .25em .3em}
+.missao p{font:400 max(11px,2.27cqw)/1.5 var(--sans);margin:0}
+
+/* CHAMADA */
+.cta{margin-top:20px;background:var(--grad);color:#fff;text-align:center;padding:clamp(48px,7.8vw,106px) 16px clamp(56px,11.5vw,158px)}
+.cta h2{font-size:clamp(46px,7vw,96px);margin:0}
+.cta h2 span{display:block}
+.cta h2 .it{font-weight:200;margin-left:-.3em}
+.cta blockquote{font:300 clamp(14px,2.2vw,30px)/1.2 var(--sans);max-width:20em;margin:1.2em auto 1.4em}
+.btn{display:flex;align-items:center;justify-content:center;max-width:802px;height:clamp(66px,13.3vw,182px);margin:0 auto;border-radius:clamp(18px,2.6vw,36px);background:linear-gradient(90deg,rgba(255,255,255,.62),rgba(255,255,255,.45));text-decoration:none;font:300 clamp(22px,3.5vw,48px)/1 var(--sans);transition:background .2s}
+.btn b{font-weight:700}
+.btn:hover{background:linear-gradient(90deg,rgba(255,255,255,.75),rgba(255,255,255,.6))}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+
+/* BENEFÍCIOS */
+.benef{margin-top:clamp(40px,9vw,124px)}
+.benef img{width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* REDES */
+.redes{background:var(--grad);color:#fff;text-align:center;padding:clamp(18px,2.3vw,32px) 16px clamp(14px,1.7vw,24px)}
+.redes h2{font:500 clamp(12px,2vw,28px)/1 Montserrat,var(--sans);letter-spacing:.22em;margin:0}
+.redes .ico{display:flex;justify-content:center;gap:clamp(80px,14.6vw,200px);margin:clamp(28px,4.2vw,58px) 0 clamp(36px,9vw,124px)}
+.redes .ico a{display:block;width:clamp(40px,9.4vw,128px);aspect-ratio:1;border-radius:50%;transition:transform .2s}
+.redes .ico a:hover{transform:scale(1.06)}
+.redes .ico a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.redes .ico svg{width:100%;height:100%}
+.redes small{font:500 clamp(10px,1.45vw,20px)/1 Montserrat,var(--sans);letter-spacing:.18em}
+
+/* FRASE FINAL */
+.frase{text-align:center;padding:clamp(48px,13vw,180px) 16px clamp(64px,12vw,170px)}
+.frase p{font:200 clamp(22px,5.3vw,72px)/1.03 var(--sans);max-width:16em;margin:0 auto}
+
+.zap{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.zap svg{width:30px;height:30px}
+.zap:focus-visible{outline:3px solid var(--c2);outline-offset:3px}
+
+@media(max-width:600px){
+ .hero{aspect-ratio:390/470}
+ .hero .tag{display:none}
+ .hero .nome{top:-1.5%;left:23%;font-size:26cqw}
+ .hero .sob{top:17.5%;right:17%;font-size:5.5cqw}
+ .hero .foto{left:4%;top:13%;width:78%}
+ .missao .txt{left:62%;width:34%}
+ .missao p{font-size:max(10.5px,2.6cqw)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.redes .ico a{transition:none}}
 </style>
 </head>
 <body>
 
-<nav class="nav" aria-label="Principal">
-  <div class="wrap">
-    <a class="brand" href="#inicio">Vivian Cunha <small>Psicanalista</small></a>
-    <div class="links">
-      <a href="#sobre">Sobre</a>
-      <a href="#analise">Como funciona</a>
-      <a href="#quando">Quando procurar</a>
-      <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
-    </div>
-  </div>
-</nav>
-
-<header class="band hero" id="inicio">
-  <div class="wrap">
-    <div class="top">
-      <h1>Vivian Cunha <b>Psicanalista</b></h1>
-      <div>
-        <p class="lead">Um espaço de escuta para falar do que dói, entender o que se repete e encontrar outras formas de viver. Atendimento online e presencial para adultos.</p>
-        <div class="acts">
-          <a class="btn main js-wa" href="#contato" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
-            Agendar pelo WhatsApp
-          </a>
-          <a class="btn ghost" href="#analise">Como funciona</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <svg class="scene" viewBox="0 0 1400 470" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração de um consultório tranquilo com divã, poltrona, planta e luz da janela">
-    <defs>
-      <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d2a42"/><stop offset="1" stop-color="#4a1f33"/></linearGradient>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c99a"/><stop offset="1" stop-color="#efd0c8"/></linearGradient>
-      <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c99a" stop-opacity=".32"/><stop offset="1" stop-color="#f6c99a" stop-opacity="0"/></linearGradient>
-      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1727"/><stop offset="1" stop-color="#2e1220"/></linearGradient>
-      <g id="leaf"><path d="M0 0c14-10 34-10 46 0-12 10-32 10-46 0z"/></g>
-    </defs>
-    <rect width="1400" height="470" fill="url(#wall)"/>
-    <!-- window -->
-    <g transform="translate(250 40)">
-      <rect x="-14" y="-14" width="268" height="298" rx="6" fill="#3a1727"/>
-      <rect width="240" height="270" fill="url(#sky)"/>
-      <circle cx="160" cy="190" r="44" fill="#e5a23c"/>
-      <path d="M0 230c40-26 80-30 120-16s80 10 120-10v66H0z" fill="#d9a69a"/>
-      <path d="M0 252c50-18 100-16 150-4s70 6 90 0v22H0z" fill="#c98e86"/>
-      <rect x="116" width="8" height="270" fill="#3a1727"/>
-      <rect y="131" width="240" height="8" fill="#3a1727"/>
-      <path d="M-30 -20h70c-6 100 4 220 20 310h-90z" fill="#efd0c8" opacity=".9"/>
-      <path d="M270 -20h-70c6 100-4 220-20 310h90z" fill="#efd0c8" opacity=".9"/>
+<header class="hero">
+  <p class="tag">PSICANÁLISE | TERAPEUTA</p>
+  <h1><span class="nome">Vivian</span><span class="sob">Cunha</span></h1>
+  <svg viewBox="0 0 1366 1725" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round">
+      <path d="M-30 300C260 110 640-30 1050-18c290 10 380 210 300 470-90 300-420 560-780 700C330 1240 120 1278-30 1286"/>
+      <path d="M1366 1048c-30-6-60 2-62 16 0 16 40 20 62 18"/>
+      <path d="M-30 1640c260 22 520 10 700-20"/>
     </g>
-    <!-- light beam on floor -->
-    <path d="M250 324h240l330 146H330z" fill="url(#beam)"/>
-    <!-- floor -->
-    <rect y="330" width="1400" height="140" fill="url(#floor)"/>
-    <rect y="326" width="1400" height="8" fill="#2e1220"/>
-    <!-- rug -->
-    <ellipse cx="760" cy="420" rx="360" ry="36" fill="#7a3a52"/>
-    <ellipse cx="760" cy="420" rx="320" ry="26" fill="none" stroke="#e5a23c" stroke-width="2" stroke-dasharray="2 10" opacity=".7"/>
-    <!-- frame -->
-    <g transform="translate(690 70)">
-      <rect width="150" height="110" rx="4" fill="#efd0c8"/>
-      <rect x="10" y="10" width="130" height="90" fill="#f6e4de"/>
-      <path d="M22 84c18-30 34-44 52-30s30 2 54-22" fill="none" stroke="#4a1f33" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="104" cy="34" r="9" fill="#e5a23c"/>
-    </g>
-    <!-- divan -->
-    <g transform="translate(560 250)">
-      <ellipse cx="200" cy="168" rx="230" ry="12" fill="#1f0b15" opacity=".5"/>
-      <rect x="10" y="150" width="14" height="22" rx="3" fill="#2e1220"/>
-      <rect x="380" y="150" width="14" height="22" rx="3" fill="#2e1220"/>
-      <path d="M0 40c0-30 20-50 46-50 16 0 26 10 28 30v40H0z" fill="#c98e86"/>
-      <rect x="0" y="70" width="410" height="84" rx="22" fill="#efd0c8"/>
-      <rect x="0" y="122" width="410" height="32" rx="14" fill="#d9a69a"/>
-      <rect x="30" y="52" width="370" height="40" rx="18" fill="#f6e4de"/>
-      <path d="M28 28c24-14 60-12 76 6 6 8 2 22-10 26-26 6-50 2-66-6-10-6-8-20 0-26z" fill="#e5a23c"/>
-      <path d="M40 40c18-6 40-6 54 2" stroke="#c7832a" stroke-width="2" fill="none" opacity=".7"/>
-      <path d="M250 60c40 0 90 6 120 22" stroke="#d9a69a" stroke-width="2" fill="none"/>
-    </g>
-    <!-- armchair -->
-    <g transform="translate(1040 222)">
-      <ellipse cx="90" cy="196" rx="120" ry="10" fill="#1f0b15" opacity=".5"/>
-      <rect x="22" y="170" width="10" height="28" rx="3" fill="#2e1220"/>
-      <rect x="150" y="170" width="10" height="28" rx="3" fill="#2e1220"/>
-      <path d="M30 0h120c20 0 30 12 30 34v100H0V34C0 12 10 0 30 0z" fill="#7a3a52"/>
-      <rect x="-14" y="84" width="44" height="96" rx="20" fill="#8d4862"/>
-      <rect x="152" y="84" width="44" height="96" rx="20" fill="#6b2f47"/>
-      <rect x="20" y="112" width="142" height="62" rx="16" fill="#8d4862"/>
-      <rect x="20" y="150" width="142" height="24" rx="10" fill="#6b2f47"/>
-    </g>
-    <!-- side table, notebook and cup -->
-    <g transform="translate(1250 300)">
-      <rect x="0" y="0" width="90" height="10" rx="4" fill="#efd0c8"/>
-      <rect x="40" y="10" width="10" height="104" fill="#c98e86"/>
-      <rect x="18" y="110" width="54" height="8" rx="4" fill="#c98e86"/>
-      <rect x="8" y="-10" width="44" height="10" rx="2" fill="#f6e4de"/>
-      <rect x="8" y="-14" width="44" height="4" rx="2" fill="#e5a23c"/>
-      <path d="M60 -26h20v20c0 6-4 8-10 8s-10-2-10-8z" fill="#f6e4de"/>
-      <path d="M80 -20c8 0 8 10 0 10" stroke="#f6e4de" stroke-width="3" fill="none"/>
-      <path id="steam" d="M66 -34c-6-8 6-12 0-22M74 -34c-6-8 6-12 0-22" stroke="#efd0c8" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"><animate attributeName="opacity" values=".2;.8;.2" dur="4s" repeatCount="indefinite"/></path>
-    </g>
-    <!-- floor lamp -->
-    <g transform="translate(980 60)">
-      <path d="M-40 260h120L40 400h-40z" fill="url(#beam)" opacity=".7"/>
-      <rect x="18" y="80" width="5" height="330" fill="#c98e86"/>
-      <ellipse cx="20" cy="410" rx="34" ry="7" fill="#c98e86"/>
-      <path d="M-14 80h68l-14-60H0z" fill="#e5a23c"/>
-      <path d="M-14 80h68" stroke="#c7832a" stroke-width="3"/>
-    </g>
-    <!-- plant -->
-    <g transform="translate(120 250)">
-      <ellipse cx="60" cy="170" rx="70" ry="8" fill="#1f0b15" opacity=".5"/>
-      <path d="M20 110h80l-10 60H30z" fill="#c98e86"/>
-      <rect x="14" y="100" width="92" height="16" rx="4" fill="#d9a69a"/>
-      <g fill="#6f8f6a">
-        <use href="#leaf" transform="translate(60 100) rotate(-110) scale(2)"/>
-        <use href="#leaf" transform="translate(60 100) rotate(-70) scale(2.2)"/>
-        <use href="#leaf" transform="translate(58 100) rotate(-140) scale(1.7)"/>
-        <use href="#leaf" transform="translate(62 100) rotate(-40) scale(1.8)"/>
-        <use href="#leaf" transform="translate(60 100) rotate(-90) scale(2.5)"/>
-      </g>
-      <g fill="#87a982">
-        <use href="#leaf" transform="translate(60 100) rotate(-100) scale(1.4)"/>
-        <use href="#leaf" transform="translate(60 100) rotate(-58) scale(1.3)"/>
-      </g>
-    </g>
+    <path d="M1366 660c-110 90-230 200-330 300l-14 30c120-90 240-190 344-260z" fill="#fff"/>
+    <path d="M1366 1400c-200 130-480 210-760 205C420 1600 160 1570-30 1520v22c200 50 470 82 650 82 290 0 560-70 746-180z" fill="#fff"/>
   </svg>
+  <img class="foto" src="assets/vivian-hero.webp" alt="Vivian Cunha, psicanalista, sorrindo em seu consultório" width="1300" height="1949" fetchpriority="high">
 </header>
 
-<section class="band" aria-label="Formato do atendimento" style="padding-block:0">
-  <div class="wrap facts">
-    <div><b>Online</b><span>Sessões por vídeo, de onde você estiver</span></div>
-    <div><b>Presencial</b><span>Consultório com horário agendado</span></div>
-    <div><b>Adultos</b><span>Atendimento individual</span></div>
-  </div>
-</section>
+<main>
+<section class="papel" aria-label="Atendimento">
+  <div class="col">
+    <div class="card borda c1">
+      <p class="t serif g" style="margin:0">Atendimento<br>Online</p>
+      <img class="img" src="assets/atendimento-online.jpg" alt="Sessão de atendimento online por vídeo" width="1200" height="800" loading="lazy">
+    </div>
+    <div class="card c2">
+      <p class="t serif it" style="margin:0;font-style:normal">Sessões<br>Individuais</p>
+    </div>
+    <a class="card borda c3 js-wa" href="https://wa.me/5511968497209" target="_blank" rel="noopener">
+      <span class="t serif g"><span>Fale</span><br><span>comigo</span></span>
+      <img class="cel" src="assets/celular.webp" alt="" width="1100" height="790" loading="lazy" style="height:auto">
+    </a>
 
-<section class="band" id="sobre">
-  <div class="wrap two">
-    <div>
-      <h2>Sobre mim</h2>
-      <blockquote class="quote">“Aquilo que não se pode dizer não deixa de existir: insiste, se repete e pede para ser escutado.”<cite>Sobre a escuta psicanalítica</cite></blockquote>
-    </div>
-    <div class="body">
-      <p>Sou Vivian Cunha, psicanalista. Meu trabalho é oferecer uma escuta atenta e sem julgamentos, em que você possa falar livremente sobre o que sente, pensa e vive.</p>
-      <p>Na psicanálise, não partimos de respostas prontas. Cada pessoa tem uma história singular, e é a partir da sua própria fala que vamos, juntos, dando sentido ao sofrimento, aos sintomas e às repetições que aparecem nas relações, no trabalho e na vida.</p>
-      <p>Atendo adultos nos formatos online e presencial, com sigilo e respeito ao seu tempo.</p>
-      <p class="muted">Formação e trajetória: inclua aqui sua formação em psicanálise, instituição e anos de experiência.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band rose" id="analise">
-  <div class="wrap">
-    <div class="head">
-      <h2>Como funciona a análise</h2>
-      <p>Um processo construído no seu ritmo. Do primeiro contato às sessões regulares, tudo é combinado com você.</p>
-    </div>
-    <ol class="steps">
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#4a1f33"/><path d="M17 20h22a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H27l-7 6v-6h-3a3 3 0 0 1-3-3V23a3 3 0 0 1 3-3z" fill="#e5a23c"/></svg>
-        <h3>Primeiro contato</h3>
-        <p>Você me chama pelo WhatsApp, conta brevemente o que procura e combinamos um horário.</p>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#4a1f33"/><circle cx="21" cy="24" r="6" fill="#efd0c8"/><circle cx="36" cy="24" r="6" fill="#e5a23c"/><path d="M11 42c1-7 5-11 10-11s9 4 10 11zM26 42c1-7 5-11 10-11s9 4 10 11z" fill="#efd0c8"/></svg>
-        <h3>Entrevistas iniciais</h3>
-        <p>Nos primeiros encontros nos conhecemos, você fala do que o trouxe e avaliamos juntos o início do trabalho.</p>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#4a1f33"/><rect x="15" y="17" width="26" height="24" rx="3" fill="#efd0c8"/><rect x="15" y="17" width="26" height="7" rx="3" fill="#e5a23c"/><circle cx="22" cy="31" r="2.5" fill="#4a1f33"/><circle cx="34" cy="31" r="2.5" fill="#4a1f33"/></svg>
-        <h3>Sessões regulares</h3>
-        <p>Definimos frequência, dia e horário fixos. Em geral, as sessões são semanais.</p>
-      </li>
-      <li>
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#4a1f33"/><path d="M28 14l11 5v8c0 8-5 13-11 15-6-2-11-7-11-15v-8z" fill="#efd0c8"/><path d="M23 28l4 4 7-8" stroke="#4a1f33" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>Sigilo sempre</h3>
-        <p>Tudo o que é dito em sessão é confidencial. Online ou presencial, o espaço é só seu.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="band" id="quando">
-  <div class="wrap">
-    <div class="head">
-      <h2>Quando procurar uma psicanalista</h2>
-      <p>Não é preciso ter um motivo “grande o suficiente”. Se algo incomoda e insiste, vale a pena falar sobre isso.</p>
-    </div>
-    <div class="topics">
-      <div><h3>Ansiedade e angústia</h3><p>Aperto no peito, preocupação constante, sensação de que algo está fora do lugar.</p></div>
-      <div><h3>Tristeza e desânimo</h3><p>Perda de vontade, cansaço emocional, dificuldade de encontrar sentido.</p></div>
-      <div><h3>Relacionamentos</h3><p>Conflitos que se repetem no amor, na família ou nas amizades.</p></div>
-      <div><h3>Luto e perdas</h3><p>Morte, separação, mudanças de vida que deixam um vazio difícil de nomear.</p></div>
-      <div><h3>Autoestima e identidade</h3><p>Insegurança, autocrítica excessiva, dúvidas sobre quem você é e o que deseja.</p></div>
-      <div><h3>Trabalho e escolhas</h3><p>Pressão, esgotamento, dificuldade de decidir ou de sustentar os próprios desejos.</p></div>
+    <div class="sobre">
+      <h2 class="serif g">Sobre meu<br><span class="it" style="font-weight:200">trabalho</span></h2>
+      <p class="g">Como psicanalista, ofereço um espaço de escuta acolhedora, ética e sem julgamentos, onde cada pessoa pode compreender sua história, elaborar seus conflitos e fortalecer o autoconhecimento.</p>
+      <p class="g" style="margin-bottom:0">Acredito que compreender as origens do sofrimento emocional é um passo importante para promover mudanças reais e construir uma vida com mais equilíbrio, consciência e autenticidade.</p>
     </div>
   </div>
 </section>
 
-<section class="band rose" id="duvidas">
-  <div class="wrap faq">
-    <div>
-      <h2>Perguntas frequentes</h2>
-      <p style="color:var(--soft);margin-top:16px">Ficou alguma dúvida? Me chame no WhatsApp e respondo com prazer.</p>
-    </div>
-    <div>
-      <details open><summary>O atendimento online funciona como o presencial?</summary><p>Sim. A escuta psicanalítica acontece pela fala, e o vídeo preserva isso. Basta um lugar reservado, com privacidade, e uma boa conexão.</p></details>
-      <details><summary>Quanto tempo dura cada sessão?</summary><p>A duração e a frequência são combinadas nas entrevistas iniciais, de acordo com o momento e a necessidade de cada pessoa.</p></details>
-      <details><summary>Quanto tempo dura uma análise?</summary><p>Não há um prazo fixo. A análise segue o tempo de cada um e pode ser encerrada quando fizer sentido para você.</p></details>
-      <details><summary>Qual a diferença entre psicanálise e outras terapias?</summary><p>A psicanálise não oferece conselhos ou técnicas prontas. Ela trabalha com a sua fala livre para que você descubra o que está por trás do sofrimento e possa se posicionar de outra forma diante dele.</p></details>
-      <details><summary>Como faço para agendar?</summary><p>Clique em “Agendar pelo WhatsApp”, mande uma mensagem e combinamos o melhor horário para a primeira conversa.</p></details>
-    </div>
+<section class="missao" aria-labelledby="missao-t">
+  <div class="txt">
+    <h2 id="missao-t">Minha<br>missão</h2>
+    <p>Promover acolhimento, autoconhecimento e transformação por meio da escuta psicanalítica, ajudando cada pessoa a compreender sua história e encontrar novos caminhos para viver com mais equilíbrio e autenticidade.</p>
   </div>
 </section>
 
-<section class="band cta" id="contato">
-  <div class="wrap">
-    <div>
-      <h2>Dar o primeiro passo é falar</h2>
-      <p style="margin-top:16px;max-width:30em">Envie uma mensagem e agende sua primeira conversa. Respondo pessoalmente, com sigilo.</p>
-      <a class="btn main js-wa" href="#contato" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
-    </div>
-    <div class="contact">
-      <a class="row js-wa" href="#contato" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="#e5a23c" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span><span><small>WhatsApp</small><span class="js-wa-text"></span></span></a>
-      <a class="row js-ig" href="#contato" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#e5a23c" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e5a23c"/></svg></span><span><small>Instagram</small><span class="js-ig-text"></span></span></a>
-      <div class="row" style="display:flex;gap:14px;align-items:center;color:#fff"><span class="ico"><svg viewBox="0 0 24 24" fill="#e5a23c" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><span><small>Atendimento</small><span class="js-city"></span></span></div>
-      <p class="note">Número de WhatsApp e cidade de exemplo: troque no topo do script, no fim deste arquivo.</p>
-    </div>
-  </div>
+<section class="cta" aria-labelledby="cta-t">
+  <h2 id="cta-t" class="serif"><span>Vamos</span><span class="it">começar?</span></h2>
+  <blockquote>“Toda transformação verdadeira começa no encontro honesto com aquilo que existe dentro de nós.”</blockquote>
+  <a class="btn js-wa" href="https://wa.me/5511968497209" target="_blank" rel="noopener"><span class="g">Fale <b>comigo</b></span></a>
 </section>
+
+<section class="benef" aria-labelledby="benef-t">
+  <h2 id="benef-t" class="sr">Benefícios da terapia</h2>
+  <img src="assets/beneficios-da-terapia.jpg" width="1024" height="1536" loading="lazy" alt="Benefícios da terapia: autoconhecimento, compreenda seus sentimentos, pensamentos e comportamentos com mais clareza; equilíbrio emocional, desenvolva inteligência emocional e lide melhor com os desafios do dia a dia; escolhas mais conscientes, tome decisões alinhadas com quem você é e com o que deseja para sua vida; relacionamentos saudáveis, melhore sua comunicação, estabeleça limites e construa conexões mais verdadeiras; mais bem-estar, reduza a ansiedade, o estresse e viva com mais leveza, propósito e qualidade de vida. A terapia não muda o que aconteceu, mas transforma a forma como você se relaciona com isso. Você merece esse cuidado.">
+</section>
+</main>
 
 <footer>
-  <div class="wrap">
-    <span>© <span id="yr"></span> Vivian Cunha · Psicanalista</span>
-    <span>Em caso de emergência, ligue 188 (CVV) ou 192 (SAMU).</span>
-  </div>
+  <section class="redes" aria-labelledby="redes-t">
+    <h2 id="redes-t">ME ACOMPANHE NAS REDES</h2>
+    <div class="ico">
+      <a href="https://www.instagram.com/psicanalistaviviancunha" target="_blank" rel="noopener" aria-label="Instagram @psicanalistaviviancunha">
+        <svg viewBox="0 0 128 128" aria-hidden="true"><rect x="8" y="8" width="112" height="112" rx="30" fill="none" stroke="#fff" stroke-width="10"/><circle cx="64" cy="64" r="25" fill="none" stroke="#fff" stroke-width="10"/><circle cx="96" cy="32" r="7.5" fill="#fff"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@viviancunhapsicanalista1" target="_blank" rel="noopener" aria-label="TikTok @viviancunhapsicanalista1">
+        <svg viewBox="0 0 128 128" aria-hidden="true"><circle cx="64" cy="64" r="64" fill="#fff"/><path d="M70 30h12c1 9 7 16 16 17v12c-6 0-12-2-16-5v26c0 13-10 22-22 22s-22-9-22-21c0-13 11-23 25-21v12c-6-2-13 2-13 9 0 6 4 10 10 10s10-4 10-11z" fill="#8f7558"/><path d="M66 34h12c1 9 7 16 16 17v12c-6 0-12-2-16-5v26c0 13-10 22-22 22s-22-9-22-21c0-13 11-23 25-21v12c-6-2-13 2-13 9 0 6 4 10 10 10s10-4 10-11z" fill="none" stroke="#5e4630" stroke-width="2.5"/></svg>
+      </a>
+    </div>
+    <small>© <span id="ano">2026</span> · Todos os direitos reservados</small>
+  </section>
+  <section class="frase" aria-label="Frase">
+    <p class="g">“Toda transformação verdadeira começa no encontro honesto com aquilo que existe dentro de nós.”</p>
+  </section>
 </footer>
 
-<a class="float js-wa" href="#contato" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+<a class="zap js-wa" href="https://wa.me/5511968497209" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
   <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
 
 <script>
 {
-  /* ===== EDITE AQUI ===== */
-  const CONFIG = {
-    whatsapp: "5511999999999",            // DDI + DDD + número, só dígitos (exemplo)
-    mensagem: "Olá, Vivian! Vim pelo seu site e gostaria de agendar uma conversa.",
-    instagram: "viviancunhapsicanalista", // usuário sem @
-    cidade: "São Paulo · SP e online"     // exemplo
-  };
-  /* ====================== */
-  const wa = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(CONFIG.mensagem);
-  const fmt = n => n.replace(/^55(\d{2})(\d{4,5})(\d{4})$/, "($1) $2-$3");
-  document.querySelectorAll(".js-wa").forEach(a => a.href = wa);
-  document.querySelectorAll(".js-ig").forEach(a => a.href = "https://instagram.com/" + CONFIG.instagram);
-  document.querySelectorAll(".js-wa-text").forEach(e => e.textContent = fmt(CONFIG.whatsapp));
-  document.querySelectorAll(".js-ig-text").forEach(e => e.textContent = "@" + CONFIG.instagram);
-  document.querySelectorAll(".js-city").forEach(e => e.textContent = CONFIG.cidade);
-  document.getElementById("yr").textContent = new Date().getFullYear();
+  const msg = "Olá, Vivian! Vim pelo seu site e gostaria de agendar uma conversa.";
+  document.querySelectorAll(".js-wa").forEach(a => a.href = "https://wa.me/5511968497209?text=" + encodeURIComponent(msg));
+  document.getElementById("ano").textContent = new Date().getFullYear();
 }
 </script>
 </body>

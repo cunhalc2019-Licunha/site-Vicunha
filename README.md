@@ -1,19 +1,11 @@
-# Vivian Cunha · Psicanalista
+# Vivian Cunha · Psicanálise | Terapeuta
 
-Site institucional em uma única página (`index.html`), sem dependências e pronto para o **GitHub Pages**.
+Recriação do site original da Canva em HTML/CSS puro: uma página (`index.html`) com as imagens em `assets/`.
+Não precisa de build. Funciona no GitHub Pages e na Vercel.
 
-## Editar contatos
-No fim do `index.html`, troque os dados de exemplo no bloco `CONFIG`:
-
-```js
-whatsapp: "5511999999999",            // DDI + DDD + número
-instagram: "viviancunhapsicanalista",
-cidade: "São Paulo · SP e online"
-```
-
-Também complete o parágrafo "Formação e trajetória" na seção **Sobre mim**.
+- WhatsApp: links `wa.me/5511968497209`
+- Instagram: @psicanalistaviviancunha · TikTok: @viviancunhapsicanalista1
+- Fontes: Noto Serif Display, Raleway e Montserrat (Google Fonts)
 
 ## Publicar no GitHub Pages
-1. Envie os arquivos para o repositório (branch `main`).
-2. Vá em **Settings → Pages**, em *Source* escolha **Deploy from a branch**, depois `main` e a pasta `/ (root)`.
-3. O site fica em `https://SEU-USUARIO.github.io/NOME-DO-REPO/`.
+Settings → Pages → Deploy from a branch → `main` / `(root)`.
