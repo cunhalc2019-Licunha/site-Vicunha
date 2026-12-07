@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vivian-cunha-psicanalista.vercel.app/sitemap.xml

@@ -3,18 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vivian Cunha Psicanalista</title>
+<title>Vivian Cunha | Psicanalista e Terapeuta</title>
 <meta name="claude:search" content="Site de uma psicanalista e terapeuta com atendimento online e sessões individuais: foto de destaque, cartões de serviço, sobre o trabalho, missão, chamada para conversar no WhatsApp, benefícios da terapia e redes sociais. Visual elegante em tons de bege, caramelo e marrom com tipografia serifada fina. Abre com animação no topo, menu fixo translúcido e seções que surgem ao rolar. Página única, também chamada de site institucional ou landing page de terapia.">
 <meta name="description" content="Vivian Cunha, psicanalista e terapeuta. Atendimento online e sessões individuais em um espaço de escuta acolhedora, ética e sem julgamentos. Fale comigo pelo WhatsApp.">
+<link rel="canonical" href="https://vivian-cunha-psicanalista.vercel.app/">
 <meta property="og:title" content="Vivian Cunha | Psicanálise e Terapia">
 <meta property="og:description" content="Atendimento online e sessões individuais. Um espaço de escuta acolhedora, ética e sem julgamentos.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/missao.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://vivian-cunha-psicanalista.vercel.app/">
+<meta property="og:image" content="https://vivian-cunha-psicanalista.vercel.app/assets/missao.jpg">
+<meta property="og:image:alt" content="Vivian Cunha, psicanalista">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Vivian Cunha · Psicanálise e Terapia","description":"Atendimento psicanalítico online e sessões individuais.","url":"https://vivian-cunha-psicanalista.vercel.app/","image":"https://vivian-cunha-psicanalista.vercel.app/assets/missao.jpg","telephone":"+55 11 96849-7209","areaServed":"BR","founder":{"@type":"Person","name":"Vivian Cunha","jobTitle":"Psicanalista"},"sameAs":["https://www.instagram.com/psicanalistaviviancunha","https://www.tiktok.com/@viviancunhapsicanalista1"]}</script>
 <meta name="theme-color" content="#4d3622">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234d3622'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23ccbba1'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wdth,wght@0,62.5,300;1,62.5,200;1,100,100;1,100,300&family=Raleway:ital,wght@0,200;0,300;0,400;0,700;1,300&family=Montserrat:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wdth,wght@0,62.5,300;0,100,300;1,62.5,200;1,100,100;1,100,300&family=Raleway:ital,wght@0,200;0,300;0,400;0,700;1,300&family=Montserrat:wght@500;600&family=Sacramento&display=swap" rel="stylesheet">
 <style>
 /* VOICE  elegante e acolhedor, recriação fiel do site original
    IDEA   editorial de revista: foto grande, serifas finas condensadas, ouro envelhecido
@@ -22,13 +28,14 @@
    COLOUR papel #fbfaf8, caramelo #ccbba1, café #4d3622, branco
    TYPE   Noto Serif Display (fina, condensada) + Raleway + Montserrat
    LAYOUT tudo escala proporcionalmente à largura, como no original; colunas de 955px no centro */
-:root{color-scheme:light;--c1:#ccbba1;--c2:#4d3622;--grad:linear-gradient(90deg,#ccbba1,#4d3622);--serif:"Noto Serif Display",Didot,Georgia,serif;--sans:Raleway,system-ui,sans-serif}
+:root{color-scheme:light;--c1:#ccbba1;--c2:#4d3622;--grad:linear-gradient(90deg,#ccbba1,#4d3622);--gradtx:linear-gradient(90deg,#8b7356,#4d3622);--serif:"Noto Serif Display",Didot,Georgia,serif;--sans:Raleway,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:#fff;color:var(--c2);font:16px/1.5 var(--sans);overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gt{background-image:var(--gradtx)}
 .serif{font-family:var(--serif);font-variation-settings:"wdth" 62.5;font-weight:300;letter-spacing:-.02em;line-height:.92}
 .it{font-style:italic}
 
@@ -52,7 +59,7 @@ a{color:inherit}
 .card .t{position:absolute;top:50%;transform:translate(-50%,-50%);text-align:center;font-size:8.5cqw;white-space:nowrap}
 .c1 .t{left:27%}
 .c1 .img{position:absolute;left:49.4%;top:18%;width:48.8%;height:74%;object-fit:cover;clip-path:polygon(0 18%,8% 0,86% 0,100% 22%,100% 88%,93% 100%,13% 100%,0 80%);border-radius:3cqw}
-.c2{background:#8a6036 url(assets/sessoes-individuais.jpg) center/cover;overflow:hidden}
+.c2{overflow:hidden}
 .c2 .t{left:74.5%;color:#fff;font-size:9.4cqw}
 .c3 .t{left:25%;font-size:10cqw}
 .c3 .t span{display:inline-block;border-bottom:.75cqw solid var(--c1);padding-bottom:.1em;line-height:.85}
@@ -66,36 +73,68 @@ a{color:inherit}
 .sobre p{font:300 clamp(17px,2.3vw,31px)/1.75 var(--sans);margin:0 0 1.6em}
 
 /* MISSÃO */
-.missao{position:relative;aspect-ratio:1366/2012;background:#2b2523 url(assets/missao.jpg) 40% 0/cover;container-type:inline-size;color:#fff}
+.missao{position:relative;aspect-ratio:1366/2012;background:#2b2523 url(assets/missao.jpg) 40% 0/cover no-repeat;container-type:inline-size;color:#fff}
 .missao .txt{position:absolute;left:64.6%;top:5.6%;width:32%}
 .missao h2{font:200 italic 7.4cqw/.92 var(--serif);font-variation-settings:"wdth" 62.5;letter-spacing:-.02em;margin:0 0 .25em .3em}
 .missao p{font:400 max(11px,2.27cqw)/1.5 var(--sans);margin:0}
 
 /* CHAMADA */
-.cta{margin-top:20px;background:var(--grad);color:#fff;text-align:center;padding:clamp(48px,7.8vw,106px) 16px clamp(56px,11.5vw,158px)}
+.cta{margin-top:20px;background:linear-gradient(90deg,#b5a083,#4d3622);color:#fff;text-align:center;padding:clamp(48px,7.8vw,106px) 16px clamp(56px,11.5vw,158px)}
 .cta h2{font-size:clamp(46px,7vw,96px);margin:0}
 .cta h2 span{display:block}
 .cta h2 .it{font-weight:200;margin-left:-.3em}
-.cta blockquote{font:300 clamp(14px,2.2vw,30px)/1.2 var(--sans);max-width:20em;margin:1.2em auto 1.4em}
+.cta blockquote{text-shadow:0 1px 12px rgba(60,40,25,.35);font:300 clamp(14px,2.2vw,30px)/1.2 var(--sans);max-width:20em;margin:1.2em auto 1.4em}
 .btn{display:flex;align-items:center;justify-content:center;max-width:802px;height:clamp(66px,13.3vw,182px);margin:0 auto;border-radius:clamp(18px,2.6vw,36px);background:linear-gradient(90deg,rgba(255,255,255,.62),rgba(255,255,255,.45));text-decoration:none;font:300 clamp(22px,3.5vw,48px)/1 var(--sans);transition:background .2s}
 .btn b{font-weight:700}
 .btn:hover{background:linear-gradient(90deg,rgba(255,255,255,.75),rgba(255,255,255,.6))}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
 
 /* BENEFÍCIOS */
-.benef{margin-top:clamp(40px,9vw,124px)}
-.benef img{width:100%;height:auto}
+.benef{margin-top:clamp(40px,9vw,124px);position:relative;overflow:hidden;color:#efe5d8;background:radial-gradient(120% 80% at 30% 20%,#5a4838 0%,#3d3128 45%,#231d18 100%);container-type:inline-size}
+.benef .in{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);max-width:1366px;margin:0 auto;min-height:min(150cqw,2050px)}
+.benef .foto{position:relative}
+.benef .foto img{position:absolute;left:-22%;bottom:0;width:150%;max-width:none;-webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent);mask-image:linear-gradient(to bottom,#000 80%,transparent)}
+.benef .frase-s{position:absolute;left:14%;top:7%;z-index:1;font:400 clamp(26px,3.6cqw,50px)/1.05 Sacramento,cursive;color:#d2ad72;transform:rotate(-6deg);margin:0}
+.benef .cont{position:relative;z-index:1;padding:clamp(48px,9cqw,124px) max(4cqw,16px) clamp(40px,5cqw,70px) 2cqw;display:flex;flex-direction:column}
+.benef h2{font:300 clamp(40px,6.4cqw,88px)/1.02 var(--serif);font-variation-settings:"wdth" 100;letter-spacing:.02em;margin:0;text-align:center;color:#f6f0e8}
+.benef h2 span{display:block;color:#d2ad72}
+.benef .orn{display:flex;align-items:center;gap:14px;max-width:520px;width:80%;margin:clamp(14px,2cqw,26px) auto clamp(28px,4cqw,56px)}
+.benef .orn::before,.benef .orn::after{content:"";flex:1;height:1px;background:#a8875a}
+.benef .orn i{width:9px;height:9px;border:1.5px solid #d2ad72;transform:rotate(45deg)}
+.benef ul{list-style:none;margin:0;padding:0;display:grid;gap:clamp(22px,2.8cqw,40px)}
+.benef li{display:grid;grid-template-columns:clamp(64px,11.5cqw,156px) minmax(0,1fr);gap:clamp(16px,2.6cqw,36px);align-items:center}
+.benef .ic{aspect-ratio:1;border-radius:50%;background:#2a221c;box-shadow:inset 0 0 0 1px rgba(210,173,114,.15),0 10px 30px -10px rgba(0,0,0,.6);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.7,.2,1),background .3s}
+.benef li:hover .ic{transform:scale(1.06);background:#33291f}
+.benef .ic svg{width:56%;height:56%}
+.benef h3{font:600 clamp(14px,2cqw,27px)/1.25 Montserrat,var(--sans);letter-spacing:.09em;color:#d2ad72;margin:0 0 .35em}
+.benef li p{font:400 clamp(15px,1.95cqw,26px)/1.45 var(--sans);margin:0;color:#ece2d4}
+.benef .cit{display:flex;gap:clamp(16px,3cqw,44px);align-items:center;margin:clamp(32px,4.5cqw,60px) 0 0;padding:clamp(18px,2.2cqw,30px) clamp(20px,3.4cqw,48px);border:1px solid rgba(210,173,114,.45);border-radius:clamp(18px,2.6cqw,34px);background:rgba(20,16,12,.35);backdrop-filter:blur(6px)}
+.benef .cit svg{flex:none;width:clamp(44px,8cqw,110px)}
+.benef .cit p{margin:0;font:400 clamp(16px,2.1cqw,28px)/1.45 var(--sans);color:#f3ebe0}
+.benef .cit b{font-weight:700;color:#fff}
+.benef .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px clamp(14px,2.4cqw,32px);margin:clamp(24px,3cqw,40px) 0 0;padding:0;list-style:none;font:500 clamp(12px,1.45cqw,19px)/1 Montserrat,var(--sans);letter-spacing:.06em;color:#d2ad72}
+.benef .tags li{display:flex;align-items:center;gap:8px;grid-template-columns:none}
+.benef .tags svg{width:1.5em;height:1.5em}
+.benef .merece{text-align:center;margin:clamp(18px,2.4cqw,32px) 0 0;font:500 clamp(12px,1.45cqw,19px)/1 Montserrat,var(--sans);letter-spacing:.12em;color:#c9a46a}
+@media(max-width:820px){
+ .benef .in{grid-template-columns:minmax(0,1fr);min-height:0}
+ .benef .foto{padding-top:32px;text-align:center}
+ .benef .foto img{position:relative;left:auto;bottom:auto;width:min(78vw,460px);margin:0 auto;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+ .benef .frase-s{position:relative;left:auto;top:auto;font-size:clamp(24px,6.6vw,36px);transform:rotate(-4deg);margin:0 auto 10px}
+ .benef .cont{padding:8px 20px 48px}
+ .benef h2{margin-top:-4px}
+}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* REDES */
-.redes{background:var(--grad);color:#fff;text-align:center;padding:clamp(18px,2.3vw,32px) 16px clamp(14px,1.7vw,24px)}
+.redes{background:linear-gradient(90deg,#b5a083,#4d3622);color:#fff;text-align:center;padding:clamp(18px,2.3vw,32px) 16px clamp(14px,1.7vw,24px)}
 .redes h2{font:500 clamp(12px,2vw,28px)/1 Montserrat,var(--sans);letter-spacing:.22em;margin:0}
 .redes .ico{display:flex;justify-content:center;gap:clamp(80px,14.6vw,200px);margin:clamp(28px,4.2vw,58px) 0 clamp(36px,9vw,124px)}
 .redes .ico a{display:block;width:clamp(40px,9.4vw,128px);aspect-ratio:1;border-radius:50%;transition:transform .2s}
 .redes .ico a:hover{transform:scale(1.06)}
 .redes .ico a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .redes .ico svg{width:100%;height:100%}
-.redes small{font:500 clamp(10px,1.45vw,20px)/1 Montserrat,var(--sans);letter-spacing:.18em}
+.redes small{font:500 clamp(12px,1.45vw,20px)/1 Montserrat,var(--sans);letter-spacing:.18em}
 
 /* FRASE FINAL */
 .frase{text-align:center;padding:clamp(48px,13vw,180px) 16px clamp(64px,12vw,170px)}
@@ -107,8 +146,8 @@ a{color:inherit}
 
 /* MODERNO: navegação, progresso, animações */
 .barra{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(var(--p,0));background:linear-gradient(90deg,#ccbba1,#4d3622);z-index:31;pointer-events:none}
-.nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(4vw,16px);background:rgba(251,250,248,.74);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid rgba(77,54,34,.08);transform:translateY(-110%);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
-.nav.on{transform:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(4vw,16px);background:rgba(251,250,248,.74);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid rgba(77,54,34,.08);transform:translateY(-110%);visibility:hidden;transition:transform .55s cubic-bezier(.2,.7,.2,1),visibility 0s .55s}
+.nav.on{transform:none;visibility:visible;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
 .nav .marca{font:300 italic 28px/1 var(--serif);font-variation-settings:"wdth" 62.5;text-decoration:none;color:var(--c2);white-space:nowrap}
 .nav .links{display:flex;gap:2px;align-items:center}
 .nav .links a{text-decoration:none;font:500 14px/1 var(--sans);color:var(--c2);padding:12px 14px;border-radius:999px;transition:background .2s}
@@ -147,12 +186,10 @@ a{color:inherit}
 .c2 .t{z-index:1}
 .c3 .cel{animation:flutua 6s ease-in-out infinite}
 @keyframes flutua{50%{transform:translateY(-3.5%) rotate(-1.2deg)}}
-.missao{background-attachment:scroll}
 .btn{position:relative;overflow:hidden;transition:transform .4s cubic-bezier(.2,.7,.2,1),background .2s}
 .btn:hover{transform:scale(1.015)}
 .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-100%);animation:brilho 4.5s 1s ease-in-out infinite}
 @keyframes brilho{0%{transform:translateX(-100%)}40%,100%{transform:translateX(100%)}}
-.benef img{border-radius:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .zap{animation:pulsa 2.8s 4s ease-out infinite}
 @keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45),0 6px 18px rgba(0,0,0,.22)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 6px 18px rgba(0,0,0,.22)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 6px 18px rgba(0,0,0,.22)}}
 
@@ -162,8 +199,10 @@ a{color:inherit}
  .hero .nome{top:-1.5%;left:23%;font-size:26cqw}
  .hero .sob{top:17.5%;right:17%;font-size:5.5cqw}
  .hero .foto{left:4%;top:13%;width:78%}
- .missao .txt{left:62%;width:34%}
- .missao p{font-size:max(10.5px,2.6cqw)}
+ .missao{aspect-ratio:auto;background-size:100% auto;background-position:0 100%;padding:44px 24px calc(150vw + 8px);background-color:#181613}
+ .missao .txt{position:relative;left:auto;top:auto;width:auto}
+ .missao h2{font-size:46px;margin-left:0}
+ .missao p{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:none}.traco{stroke-dashoffset:0}}
 </style>
@@ -186,7 +225,7 @@ a{color:inherit}
 <header class="hero" id="topo">
   <div class="fundo" aria-hidden="true"></div>
   <p class="tag">PSICANÁLISE | TERAPEUTA</p>
-  <h1 aria-label="Vivian Cunha"><span class="nome" aria-hidden="true"><span style="--i:0">V</span><span style="--i:1">i</span><span style="--i:2">v</span><span style="--i:3">i</span><span style="--i:4">a</span><span style="--i:5">n</span></span><span class="sob" aria-hidden="true">Cunha</span></h1>
+  <h1><span class="sr">Vivian Cunha, psicanalista</span><span class="nome" aria-hidden="true"><span style="--i:0">V</span><span style="--i:1">i</span><span style="--i:2">v</span><span style="--i:3">i</span><span style="--i:4">a</span><span style="--i:5">n</span></span><span class="sob" aria-hidden="true">Cunha</span></h1>
   <svg viewBox="0 0 1366 1725" preserveAspectRatio="none" aria-hidden="true">
     <g class="tr" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round">
       <path class="traco" pathLength="1" d="M-30 300C260 110 640-30 1050-18c290 10 380 210 300 470-90 300-420 560-780 700C330 1240 120 1278-30 1286"/>
@@ -210,15 +249,15 @@ a{color:inherit}
     <div class="card c2 rv">
       <p class="t serif it" style="margin:0;font-style:normal">Sessões<br>Individuais</p>
     </div>
-    <a class="card borda c3 rv js-wa" href="https://wa.me/5511968497209" target="_blank" rel="noopener">
+    <a class="card borda c3 rv js-wa" aria-label="Fale comigo pelo WhatsApp" href="https://wa.me/5511968497209" target="_blank" rel="noopener">
       <span class="t serif g"><span>Fale</span><br><span>comigo</span></span>
       <img class="cel" src="assets/celular.webp" alt="" width="1100" height="790" loading="lazy" style="height:auto">
     </a>
 
     <div class="sobre" id="sobre">
       <h2 class="serif g rv">Sobre meu<br><span class="it" style="font-weight:200">trabalho</span></h2>
-      <p class="g rv">Como psicanalista, ofereço um espaço de escuta acolhedora, ética e sem julgamentos, onde cada pessoa pode compreender sua história, elaborar seus conflitos e fortalecer o autoconhecimento.</p>
-      <p class="g rv" style="margin-bottom:0">Acredito que compreender as origens do sofrimento emocional é um passo importante para promover mudanças reais e construir uma vida com mais equilíbrio, consciência e autenticidade.</p>
+      <p class="g gt rv">Como psicanalista, ofereço um espaço de escuta acolhedora, ética e sem julgamentos, onde cada pessoa pode compreender sua história, elaborar seus conflitos e fortalecer o autoconhecimento.</p>
+      <p class="g gt rv" style="margin-bottom:0">Acredito que compreender as origens do sofrimento emocional é um passo importante para promover mudanças reais e construir uma vida com mais equilíbrio, consciência e autenticidade.</p>
     </div>
   </div>
 </section>
@@ -233,12 +272,32 @@ a{color:inherit}
 <section class="cta" id="contato" aria-labelledby="cta-t">
   <h2 id="cta-t" class="serif rv"><span>Vamos</span><span class="it">começar?</span></h2>
   <blockquote class="rv" style="--d:.15s">“Toda transformação verdadeira começa no encontro honesto com aquilo que existe dentro de nós.”</blockquote>
-  <a class="btn rv js-wa" style="--d:.3s" href="https://wa.me/5511968497209" target="_blank" rel="noopener"><span class="g">Fale <b>comigo</b></span></a>
+  <a class="btn rv js-wa" style="--d:.3s" href="https://wa.me/5511968497209" target="_blank" rel="noopener"><span class="g gt">Fale <b>comigo</b></span></a>
 </section>
 
 <section class="benef" id="beneficios" aria-labelledby="benef-t">
-  <h2 id="benef-t" class="sr">Benefícios da terapia</h2>
-  <img class="rv" src="assets/beneficios-da-terapia.jpg" width="1024" height="1536" loading="lazy" alt="Benefícios da terapia: autoconhecimento, compreenda seus sentimentos, pensamentos e comportamentos com mais clareza; equilíbrio emocional, desenvolva inteligência emocional e lide melhor com os desafios do dia a dia; escolhas mais conscientes, tome decisões alinhadas com quem você é e com o que deseja para sua vida; relacionamentos saudáveis, melhore sua comunicação, estabeleça limites e construa conexões mais verdadeiras; mais bem-estar, reduza a ansiedade, o estresse e viva com mais leveza, propósito e qualidade de vida. A terapia não muda o que aconteceu, mas transforma a forma como você se relaciona com isso. Você merece esse cuidado.">
+  <div class="in">
+    <div class="foto">
+      <p class="frase-s rv">Cuidar de você<br>é o primeiro passo<br>para mudar tudo. ♡</p>
+      <img src="assets/vivian-hero.webp" alt="" width="1300" height="1949" loading="lazy">
+    </div>
+    <div class="cont">
+      <h2 id="benef-t" class="rv">BENEFÍCIOS <span>DA TERAPIA</span></h2>
+      <div class="orn" aria-hidden="true"><i></i></div>
+      <ul>
+        <li class="rv"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#d2ad72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 8c-3-3-9-2-10 3-4 0-6 4-4 7-3 2-3 7 0 9-1 4 2 7 6 7 1 4 6 6 8 3z"/><path d="M25 8c3-3 9-2 10 3 4 0 6 4 4 7 3 2 3 7 0 9 1 4-2 7-6 7-1 4-6 6-8 3z"/><path d="M24 8v29M15 17c2 1 4 1 5 3M14 26c2-1 4 0 5 2M33 17c-2 1-4 1-5 3M34 26c-2-1-4 0-5 2"/></svg></span><div><h3>AUTOCONHECIMENTO</h3><p>Compreenda seus sentimentos, pensamentos e comportamentos com mais clareza.</p></div></li>
+        <li class="rv"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#d2ad72" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M24 39S8 29.5 8 18.5C8 13 12 9.5 16.5 9.5c3.3 0 5.9 1.8 7.5 4.5 1.6-2.7 4.2-4.5 7.5-4.5C36 9.5 40 13 40 18.5 40 29.5 24 39 24 39z"/></svg></span><div><h3>EQUILÍBRIO EMOCIONAL</h3><p>Desenvolva inteligência emocional e lide melhor com os desafios do dia a dia.</p></div></li>
+        <li class="rv"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#d2ad72" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="26" r="14"/><circle cx="22" cy="26" r="8.5"/><circle cx="22" cy="26" r="3"/><path d="M22 26 37 11M33 9l4 2 2 4M37 11l-1-5M37 11l5-1"/></svg></span><div><h3>ESCOLHAS MAIS CONSCIENTES</h3><p>Tome decisões alinhadas com quem você é e com o que deseja para sua vida.</p></div></li>
+        <li class="rv"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#d2ad72" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M24 36c-5-4-6-12 0-22 6 10 5 18 0 22z"/><path d="M23 36c-7-1-12-7-11-16 6 3 10 8 11 16zM25 36c7-1 12-7 11-16-6 3-10 8-11 16z"/><path d="M22 36c-8 1-14-3-16-9 6-1 12 2 16 9zM26 36c8 1 14-3 16-9-6-1-12 2-16 9z"/></svg></span><div><h3>RELACIONAMENTOS SAUDÁVEIS</h3><p>Melhore sua comunicação, estabeleça limites e construa conexões mais verdadeiras.</p></div></li>
+        <li class="rv"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#d2ad72" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="24" r="15"/><circle cx="18.5" cy="20.5" r="1.4" fill="#d2ad72"/><circle cx="29.5" cy="20.5" r="1.4" fill="#d2ad72"/><path d="M17 28c3.5 4.5 10.5 4.5 14 0"/></svg></span><div><h3>MAIS BEM-ESTAR</h3><p>Reduza a ansiedade, o estresse e viva com mais leveza, propósito e qualidade de vida.</p></div></li>
+      </ul>
+      <blockquote class="cit rv"><svg viewBox="0 0 110 90" aria-hidden="true"><path fill="#d2ad72" d="M8 88V56C8 28 20 10 46 4l4 10C34 20 28 30 28 44h20v44zm56 0V56c0-28 12-46 38-52l4 10c-16 6-22 16-22 30h20v44z"/></svg><p>A terapia não muda o que aconteceu, mas <b>transforma</b> a forma como você se relaciona com isso. <span aria-hidden="true" style="color:#d2ad72">♡</span></p></blockquote>
+      <ul class="tags rv" aria-label="Temas">
+        <li>REFLEXÕES</li><li aria-hidden="true">|</li><li>AUTOCONHECIMENTO</li><li aria-hidden="true">|</li><li>SAÚDE MENTAL</li><li aria-hidden="true">|</li><li>ACOLHIMENTO</li>
+      </ul>
+      <p class="merece rv"><span aria-hidden="true">♥</span> VOCÊ MERECE ESSE CUIDADO.</p>
+    </div>
+  </div>
 </section>
 </main>
 
@@ -256,7 +315,7 @@ a{color:inherit}
     <small>© <span id="ano">2026</span> · Todos os direitos reservados</small>
   </section>
   <section class="frase" aria-label="Frase">
-    <p class="g rv">“Toda transformação verdadeira começa no encontro honesto com aquilo que existe dentro de nós.”</p>
+    <p class="g gt rv">“Toda transformação verdadeira começa no encontro honesto com aquilo que existe dentro de nós.”</p>
   </section>
 </footer>
 
